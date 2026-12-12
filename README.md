@@ -4,6 +4,11 @@ A Next.js portfolio with selected projects, experience and contact links.
 
 **[View the live portfolio on GitHub Pages](https://avinash-shukla1.github.io/Avinash-portfolio/)** · [Vercel mirror](https://avinash-portfolio-bice.vercel.app/)
 
+## Project links
+
+- **WhatsApp Clone:** [Public demo](https://whatsapp-clone-delta.vercel.app/) · [Vercel deployment (login required)](https://whatsapp-clone-51kmwvfkb-avinash-shukla1s-projects.vercel.app/) · [Source](https://github.com/avinash-shukla1/whatsapp-clone)
+- **Obys Agency Clone:** [Live demo](https://avinash-shukla1.github.io/obys.agency-clone/) · [Source](https://github.com/avinash-shukla1/obys.agency-clone)
+
 ## Run locally
 
 ```sh
