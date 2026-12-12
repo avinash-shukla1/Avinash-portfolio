@@ -8,6 +8,7 @@ import Footer from "@/components/footer"
 export const metadata: Metadata = {
   title: "Avinash Shukla | MERN Stack Developer",
   description: "Selected work by Avinash Shukla, an MCA student and full-stack developer building React and Node.js applications.",
+  alternates: { canonical: "https://avinash-shukla1.github.io/Avinash-portfolio/" },
 }
 
 export default function RootLayout({
