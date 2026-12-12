@@ -34,7 +34,7 @@ const projects: ProjectCardProps["project"][] = [
     title: "WhatsApp Clone",
     description: "Built a WhatsApp-inspired messaging app with phone-number login, real-time chat via Socket.IO, and MongoDB persistence.",
     image: "",
-    demoLink: "https://whatsapp-clone-delta.vercel.app/",
+    demoLink: "https://whatsapp-clone-51kmwvfkb-avinash-shukla1s-projects.vercel.app/",
     githubLink: "https://github.com/avinash-shukla1/whatsapp-clone",
     category: "backend",
     categories: ["backend", "fullstack"],

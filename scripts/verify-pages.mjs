@@ -19,7 +19,7 @@ for (const url of local) {
 for (const url of [
   "https://avinash-shukla1.github.io/obys.agency-clone/",
   "https://github.com/avinash-shukla1/obys.agency-clone",
-  "https://whatsapp-clone-delta.vercel.app/",
+  "https://whatsapp-clone-51kmwvfkb-avinash-shukla1s-projects.vercel.app/",
   "https://github.com/avinash-shukla1/whatsapp-clone",
 ]) {
   assert(urls.includes(url), `Missing project link: ${url}`)
