@@ -1,28 +1,13 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Inter, Poppins } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-})
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-poppins",
-  display: "swap",
-})
-
 export const metadata: Metadata = {
   title: "Avinash Shukla | MERN Stack Developer",
-  description: "Portfolio of Avinash Shukla, a Full-Stack Web Developer specializing in MERN stack development.",
-    generator: 'v0.dev'
+  description: "Selected work by Avinash Shukla, an MCA student and full-stack developer building React and Node.js applications.",
 }
 
 export default function RootLayout({
@@ -32,11 +17,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} ${poppins.variable} font-sans`}>
+      <body className="font-sans">
+        <a href="#main-content" className="skip-link">Skip to content</a>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           <div className="flex min-h-screen flex-col bg-background">
             <Navbar />
-            <main className="flex-1">{children}</main>
+            <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
             <Footer />
           </div>
         </ThemeProvider>
