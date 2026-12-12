@@ -2,6 +2,8 @@
 
 A Next.js portfolio with selected projects, experience and contact links.
 
+**[View the live portfolio](https://avinash-shukla1.github.io/Avinash-portfolio/)**
+
 ## Run locally
 
 ```sh
