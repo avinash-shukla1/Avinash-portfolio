@@ -2,7 +2,7 @@
 
 A Next.js portfolio with selected projects, experience and contact links.
 
-**[View the live portfolio](https://avinash-shukla1.github.io/Avinash-portfolio/)**
+**[View the live portfolio on GitHub Pages](https://avinash-shukla1.github.io/Avinash-portfolio/)** · [Vercel mirror](https://avinash-portfolio-bice.vercel.app/)
 
 ## Run locally
 
