@@ -6,8 +6,8 @@ import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 
 export const metadata: Metadata = {
-  title: "Avinash Shukla | MERN Stack Developer",
-  description: "Selected work by Avinash Shukla, an MCA student and full-stack developer building React and Node.js applications.",
+  title: "Avinash Shukla | Full-Stack Developer in Bhopal",
+  description: "Portfolio of Avinash Shukla, a full-stack developer and MCA student in Bhopal. Explore mobile and web projects built with React, Node.js, and React Native.",
   alternates: { canonical: "https://avinash-shukla1.github.io/Avinash-portfolio/" },
 }
 
