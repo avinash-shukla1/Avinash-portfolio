@@ -27,3 +27,14 @@ for (const url of [
 assert(urls.some((url) => url.startsWith("mailto:")), "Missing working email contact action")
 assert(!html.includes("Message sent!"), "Fake message confirmation must not appear")
 console.log(`Static portfolio verified: ${local.length} local paths, project links, and email contact.`)
+
+for (const [route, heading, schemaType] of [
+  ["biography", "Professional Biography", "ProfilePage"],
+  ["blog/expiry-desk", "Why I Built Expiry Desk", "BlogPosting"],
+]) {
+  const page = readFileSync(path.join(out, route, "index.html"), "utf8")
+  assert(page.includes(heading), "Missing page heading: " + route)
+  assert(page.includes(schemaType), "Missing structured data: " + route)
+  assert(html.includes(prefix + "/" + route + "/"), "Missing homepage link: " + route)
+}
+console.log("Biography and original article paths and structured data verified.")

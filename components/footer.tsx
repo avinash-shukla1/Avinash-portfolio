@@ -17,16 +17,16 @@ export default function Footer() {
 
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
             <nav className="flex gap-4">
-              <Link href="#home" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link href="/#home" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Home
               </Link>
-              <Link href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link href="/#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 About
               </Link>
-              <Link href="#projects" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link href="/#projects" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Projects
               </Link>
-              <Link href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link href="/#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Contact
               </Link>
             </nav>
