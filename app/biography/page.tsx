@@ -13,6 +13,10 @@ const person = {
     "https://www.linkedin.com/in/avinash-shukla-66b11823a/",
     "https://github.com/avinash-shukla1",
     "https://frontend-azure-xi-9fum8hsp7s.vercel.app/",
+    "https://www.instagram.com/shadow_code_x/",
+    "https://x.com/__Avinashshukla",
+    "https://www.youtube.com/@avinash_shukla",
+    "https://avinash-shukla.hashnode.dev/",
   ],
 }
 
@@ -51,6 +55,10 @@ export default function BiographyPage() {
           <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://www.linkedin.com/in/avinash-shukla-66b11823a/">LinkedIn</a>
           <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://github.com/avinash-shukla1">GitHub</a>
           <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://frontend-azure-xi-9fum8hsp7s.vercel.app/">Portfolio</a>
+          <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://www.instagram.com/shadow_code_x/">Instagram</a>
+          <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://x.com/__Avinashshukla">X</a>
+          <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://www.youtube.com/@avinash_shukla">YouTube</a>
+          <a className="rounded-lg border px-4 py-2 hover:bg-muted" href="https://avinash-shukla.hashnode.dev/">Engineering Journal</a>
           <Link className="rounded-lg bg-primary px-4 py-2 font-semibold text-primary-foreground" href="/blog/expiry-desk/">Read the Expiry Desk article</Link>
         </div>
       </section>
